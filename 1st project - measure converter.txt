@@ -1,0 +1,38 @@
+convert_from = input('Enter Starting Unit of Measurement(inches, feet, yards): ')
+convert_to = input('Enter Unit of Measurement to Convert to(inches, feet, yards): ')
+
+if convert_from.lower() in ['inches', 'inch', 'in']:
+    number_of_inches = int(input('Enter Starting Measurement in Inches: '))
+    if convert_to in ['feet', 'ft', 'foot']:
+        print('Result: '+ str(number_of_inches) + ' Inches = '+ str(round(number_of_inches/12,2)) + ' Feet')
+    elif convert_to in ['yards', 'yard', 'yrd', 'yds', 'yd']:
+        print('Result: '+ str(number_of_inches) + ' Inches = '+ str(round(number_of_inches/36,2)) + ' Yards')
+    elif convert_to in ['inches', 'inch', 'in']:
+        print('Result: '+ str(number_of_inches) + ' Inches = '+ str(number_of_inches) + ' Inches')
+    else:
+        print('Please Enter either inches, feet or yards')
+        
+elif convert_from.lower() in ['feet', 'ft', 'foot']:
+    number_of_feet = int(input('Enter Starting Measurement in Feet: '))
+    if convert_to in ['inches', 'inch', 'in']:
+        print('Result: '+ str(number_of_feet) + ' Feet = '+ str(round(number_of_feet*12,2)) + ' Inches')
+    elif convert_to in ['yards', 'yard', 'yrd', 'yds', 'yd']:
+        print('Result: '+ str(number_of_feet) + ' Feet = '+ str(round(number_of_feet/3,2)) + ' Yards')
+    elif convert_to in ['feet', 'ft', 'foot']:
+        print('Result: '+ str(number_of_feet) + ' Feet = '+ str(number_of_feet) + ' Feet')
+    else:
+        print('Please Enter either inches, feet or yards')
+
+elif convert_from.lower() in ['yards', 'yard', 'yrd', 'yds', 'yd']:
+    number_of_yards = int(input('Enter Starting Measurement in Yards: '))
+    if convert_to in ['inches', 'inch', 'in']:
+        print('Result: '+ str(number_of_yards) + ' Yards = '+ str(round(number_of_yards*36,2)) + ' Inches')
+    elif convert_to in ['feet', 'ft', 'foot']:
+        print('Result: '+ str(number_of_yards) + ' Yards = '+ str(round(number_of_yards*3,2)) + ' Feet')
+    elif convert_to in ['yards', 'yard', 'yrd', 'yds', 'yd']:
+        print('Result: '+ str(number_of_yards) + ' Yards = '+ str(number_of_yards) + ' Yards')
+    else:
+        print('Please Enter either inches, feet or yards')
+        
+else:
+    print('Please Enter either inches, feet or yards')
